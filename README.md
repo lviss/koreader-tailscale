@@ -1,5 +1,7 @@
 # Tailscale Plugin for KOReader
 
+> **This is a fork** of [victoria-riley-barnett/koreader-tailscale](https://github.com/victoria-riley-barnett/koreader-tailscale) that adds [Taildrop](#taildrop) support: files sent to the device over Taildrop are accepted automatically and land in a `taildrop` folder, so you can send epubs and other files to KOReader with no other software required. The Taildrop change wasn't accepted upstream, which is why this fork exists — see the [Taildrop section](#taildrop) below for details.
+
 It was really bothering me that I had to switch networks on my phone just to sync my Syncthing files, and checking which new IP my e-reader had picked up
 (for something like the Filebrowser plugin) was a lot of steps. This plugin fixes both: it runs [Tailscale](https://tailscale.com) on your e-reader from
 inside KOReader, so it slots right into your Syncthing, SSH or OPDS setup.
